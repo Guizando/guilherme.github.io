@@ -1,312 +1,387 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Brasa Burger | Cardápio Digital (Demo)</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23000000' stroke='%23ffffff' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='Arial, sans-serif' font-weight='900' font-size='32'%3EB.%3C/text%3E%3C/svg%3E" />
-  <script src="https://cdn.tailwindcss.com"></script>
-</head>
-<body class="bg-neutral-950 text-neutral-100 antialiased pb-28">
-
-  <!-- Barra de aviso do portfólio -->
-  <div class="border-b border-neutral-800 bg-black px-4 py-2 text-xs text-neutral-400">
-    <div class="mx-auto flex max-w-3xl items-center justify-between">
-      <span>Modelo demonstrativo • Cardápio Digital</span>
-      <a href="index.html" class="font-semibold text-white hover:underline">← Voltar ao portfólio</a>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Brasa Burger | Cardápio Digital (Demo)</title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23000000' stroke='%23ffffff' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='Arial, sans-serif' font-weight='900' font-size='32'%3EB.%3C/text%3E%3C/svg%3E"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-neutral-950 text-neutral-100 antialiased pb-28">
+    <!-- Barra de aviso do portfólio -->
+    <div
+      class="border-b border-neutral-800 bg-black px-4 py-2 text-xs text-neutral-400"
+    >
+      <div class="mx-auto flex max-w-3xl items-center justify-between">
+        <span>Modelo demonstrativo • Cardápio Digital</span>
+        <a href="index.html" class="font-semibold text-white hover:underline"
+          >← Voltar ao portfólio</a
+        >
+      </div>
     </div>
-  </div>
 
-  <!-- Cabeçalho da Hamburgueria -->
-  <header class="border-b border-neutral-800 bg-neutral-950/95">
-    <div class="mx-auto max-w-3xl px-4 py-6">
-      <div class="flex items-start justify-between gap-4">
-        <div>
-          <span class="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-0.5 text-xs font-semibold text-emerald-400">
-            <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
-            Aberto agora • 18h às 23h30
-          </span>
-          <h1 class="mt-2 text-2xl font-extrabold tracking-tight text-white sm:text-3xl">
-            Brasa Burger Artesanal
-          </h1>
-          <p class="mt-1 text-sm text-neutral-400">
-            Hambúrguer na brasa • Entrega rápida (30–45 min) ou retirada no balcão
-          </p>
+    <!-- Cabeçalho da Hamburgueria -->
+    <header class="border-b border-neutral-800 bg-neutral-950/95">
+      <div class="mx-auto max-w-3xl px-4 py-6">
+        <div class="flex items-start justify-between gap-4">
+          <div>
+            <span
+              class="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-0.5 text-xs font-semibold text-emerald-400"
+            >
+              <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+              Aberto agora • 18h às 23h30
+            </span>
+            <h1
+              class="mt-2 text-2xl font-extrabold tracking-tight text-white sm:text-3xl"
+            >
+              Brasa Burger Artesanal
+            </h1>
+            <p class="mt-1 text-sm text-neutral-400">
+              Hambúrguer na brasa • Entrega rápida (30–45 min) ou retirada no
+              balcão
+            </p>
+          </div>
+          <div
+            class="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl border border-neutral-800 bg-neutral-900 text-2xl"
+          >
+            🍔
+          </div>
         </div>
-        <div class="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl border border-neutral-800 bg-neutral-900 text-2xl">
-          🍔
+
+        <!-- Abas de Categoria -->
+        <div id="categorias" class="mt-6 flex gap-2 overflow-x-auto pb-1">
+          <!-- Gerado via JS -->
         </div>
       </div>
+    </header>
 
-      <!-- Abas de Categoria -->
-      <div id="categorias" class="mt-6 flex gap-2 overflow-x-auto pb-1">
+    <!-- Lista de Produtos -->
+    <main class="mx-auto max-w-3xl px-4 py-6">
+      <div id="lista-produtos" class="space-y-3">
         <!-- Gerado via JS -->
       </div>
-    </div>
-  </header>
+    </main>
 
-  <!-- Lista de Produtos -->
-  <main class="mx-auto max-w-3xl px-4 py-6">
-    <div id="lista-produtos" class="space-y-3">
-      <!-- Gerado via JS -->
-    </div>
-  </main>
-
-  <!-- Barra fixa do carrinho no rodapé -->
-  <div id="barra-carrinho" class="fixed inset-x-0 bottom-0 z-40 hidden border-t border-neutral-800 bg-black/95 p-4 backdrop-blur">
-    <div class="mx-auto flex max-w-3xl items-center justify-between gap-4">
-      <div>
-        <p class="text-xs text-neutral-400">
-          <span id="barra-qtd">0 itens</span> no pedido
-        </p>
-        <p id="barra-total" class="text-lg font-extrabold text-white">R$ 0,00</p>
+    <!-- Barra fixa do carrinho no rodapé -->
+    <div
+      id="barra-carrinho"
+      class="fixed inset-x-0 bottom-0 z-40 hidden border-t border-neutral-800 bg-black/95 p-4 backdrop-blur"
+    >
+      <div class="mx-auto flex max-w-3xl items-center justify-between gap-4">
+        <div>
+          <p class="text-xs text-neutral-400">
+            <span id="barra-qtd">0 itens</span> no pedido
+          </p>
+          <p id="barra-total" class="text-lg font-extrabold text-white">
+            R$ 0,00
+          </p>
+        </div>
+        <button
+          type="button"
+          onclick="abrirCarrinho()"
+          class="rounded-xl bg-white px-6 py-3 text-sm font-bold text-black transition hover:bg-neutral-200"
+        >
+          Finalizar pedido →
+        </button>
       </div>
-      <button
-        type="button"
-        onclick="abrirCarrinho()"
-        class="rounded-xl bg-white px-6 py-3 text-sm font-bold text-black transition hover:bg-neutral-200"
+    </div>
+
+    <!-- Modal do Carrinho e Checkout -->
+    <div
+      id="modal-carrinho"
+      class="fixed inset-0 z-50 hidden items-end justify-center bg-black/80 backdrop-blur-sm sm:items-center sm:p-4"
+    >
+      <div
+        class="flex max-h-[92vh] w-full max-w-lg flex-col rounded-t-3xl border border-neutral-800 bg-neutral-950 sm:rounded-3xl"
       >
-        Finalizar pedido →
-      </button>
-    </div>
-  </div>
-
-  <!-- Modal do Carrinho e Checkout -->
-  <div id="modal-carrinho" class="fixed inset-0 z-50 hidden items-end justify-center bg-black/80 backdrop-blur-sm sm:items-center sm:p-4">
-    <div class="flex max-h-[92vh] w-full max-w-lg flex-col rounded-t-3xl border border-neutral-800 bg-neutral-950 sm:rounded-3xl">
-      <!-- Topo do Modal -->
-      <div class="flex items-center justify-between border-b border-neutral-800 px-5 py-4">
-        <h2 class="text-lg font-bold text-white">Seu Pedido</h2>
-        <button
-          type="button"
-          onclick="fecharCarrinho()"
-          class="rounded-lg border border-neutral-800 px-3 py-1 text-sm text-neutral-400 hover:border-neutral-600 hover:text-white"
+        <!-- Topo do Modal -->
+        <div
+          class="flex items-center justify-between border-b border-neutral-800 px-5 py-4"
         >
-          Fechar
-        </button>
-      </div>
-
-      <!-- Conteúdo rolável -->
-      <div class="overflow-y-auto px-5 py-4 space-y-5">
-        <!-- Itens escolhidos -->
-        <div id="modal-itens" class="space-y-3"></div>
-
-        <!-- Entrega ou Retirada -->
-        <div class="space-y-2 border-t border-neutral-800 pt-4">
-          <p class="text-xs font-semibold uppercase tracking-wider text-neutral-400">Como deseja receber?</p>
-          <div class="grid grid-cols-2 gap-2">
-            <button
-              type="button"
-              id="btn-entrega"
-              onclick="definirModoEntrega('entrega')"
-              class="rounded-xl border px-3 py-2.5 text-sm font-semibold transition"
-            >
-              🛵 Entrega (+R$ 6,00)
-            </button>
-            <button
-              type="button"
-              id="btn-retirada"
-              onclick="definirModoEntrega('retirada')"
-              class="rounded-xl border px-3 py-2.5 text-sm font-semibold transition"
-            >
-              🏪 Retirar (Grátis)
-            </button>
-          </div>
+          <h2 class="text-lg font-bold text-white">Seu Pedido</h2>
+          <button
+            type="button"
+            onclick="fecharCarrinho()"
+            class="rounded-lg border border-neutral-800 px-3 py-1 text-sm text-neutral-400 hover:border-neutral-600 hover:text-white"
+          >
+            Fechar
+          </button>
         </div>
 
-        <!-- Dados do cliente -->
-        <div class="space-y-3 border-t border-neutral-800 pt-4">
-          <div>
-            <label for="cliente-nome" class="block text-xs font-medium text-neutral-400">Seu nome *</label>
-            <input
-              id="cliente-nome"
-              type="text"
-              placeholder="Ex: João Silva"
-              class="mt-1 w-full rounded-xl border border-neutral-800 bg-black px-3.5 py-2.5 text-sm text-white placeholder-neutral-600 focus:border-white focus:outline-none"
-            />
-          </div>
+        <!-- Conteúdo rolável -->
+        <div class="overflow-y-auto px-5 py-4 space-y-5">
+          <!-- Itens escolhidos -->
+          <div id="modal-itens" class="space-y-3"></div>
 
-          <div id="bloco-endereco">
-            <label for="cliente-endereco" class="block text-xs font-medium text-neutral-400">Endereço completo *</label>
-            <input
-              id="cliente-endereco"
-              type="text"
-              placeholder="Rua, número, bairro e ponto de referência"
-              class="mt-1 w-full rounded-xl border border-neutral-800 bg-black px-3.5 py-2.5 text-sm text-white placeholder-neutral-600 focus:border-white focus:outline-none"
-            />
-          </div>
-
-          <div>
-            <label for="cliente-pagamento" class="block text-xs font-medium text-neutral-400">Forma de pagamento</label>
-            <select
-              id="cliente-pagamento"
-              class="mt-1 w-full rounded-xl border border-neutral-800 bg-black px-3.5 py-2.5 text-sm text-white focus:border-white focus:outline-none"
+          <!-- Entrega ou Retirada -->
+          <div class="space-y-2 border-t border-neutral-800 pt-4">
+            <p
+              class="text-xs font-semibold uppercase tracking-wider text-neutral-400"
             >
-              <option value="Pix">Pix</option>
-              <option value="Cartão de Crédito na entrega">Cartão de Crédito</option>
-              <option value="Cartão de Débito na entrega">Cartão de Débito</option>
-              <option value="Dinheiro">Dinheiro (informar troco nas obs.)</option>
-            </select>
+              Como deseja receber?
+            </p>
+            <div class="grid grid-cols-2 gap-2">
+              <button
+                type="button"
+                id="btn-entrega"
+                onclick="definirModoEntrega('entrega')"
+                class="rounded-xl border px-3 py-2.5 text-sm font-semibold transition"
+              >
+                🛵 Entrega (+R$ 6,00)
+              </button>
+              <button
+                type="button"
+                id="btn-retirada"
+                onclick="definirModoEntrega('retirada')"
+                class="rounded-xl border px-3 py-2.5 text-sm font-semibold transition"
+              >
+                🏪 Retirar (Grátis)
+              </button>
+            </div>
           </div>
 
-          <div>
-            <label for="cliente-obs" class="block text-xs font-medium text-neutral-400">Observações (opcional)</label>
-            <input
-              id="cliente-obs"
-              type="text"
-              placeholder="Ex: Sem cebola, carne ao ponto, troco para R$ 50"
-              class="mt-1 w-full rounded-xl border border-neutral-800 bg-black px-3.5 py-2.5 text-sm text-white placeholder-neutral-600 focus:border-white focus:outline-none"
-            />
+          <!-- Dados do cliente -->
+          <div class="space-y-3 border-t border-neutral-800 pt-4">
+            <div>
+              <label
+                for="cliente-nome"
+                class="block text-xs font-medium text-neutral-400"
+                >Seu nome *</label
+              >
+              <input
+                id="cliente-nome"
+                type="text"
+                placeholder="Ex: João Silva"
+                class="mt-1 w-full rounded-xl border border-neutral-800 bg-black px-3.5 py-2.5 text-sm text-white placeholder-neutral-600 focus:border-white focus:outline-none"
+              />
+            </div>
+
+            <div id="bloco-endereco">
+              <label
+                for="cliente-endereco"
+                class="block text-xs font-medium text-neutral-400"
+                >Endereço completo *</label
+              >
+              <input
+                id="cliente-endereco"
+                type="text"
+                placeholder="Rua, número, bairro e ponto de referência"
+                class="mt-1 w-full rounded-xl border border-neutral-800 bg-black px-3.5 py-2.5 text-sm text-white placeholder-neutral-600 focus:border-white focus:outline-none"
+              />
+            </div>
+
+            <div>
+              <label
+                for="cliente-pagamento"
+                class="block text-xs font-medium text-neutral-400"
+                >Forma de pagamento</label
+              >
+              <select
+                id="cliente-pagamento"
+                class="mt-1 w-full rounded-xl border border-neutral-800 bg-black px-3.5 py-2.5 text-sm text-white focus:border-white focus:outline-none"
+              >
+                <option value="Pix">Pix</option>
+                <option value="Cartão de Crédito na entrega">
+                  Cartão de Crédito
+                </option>
+                <option value="Cartão de Débito na entrega">
+                  Cartão de Débito
+                </option>
+                <option value="Dinheiro">
+                  Dinheiro (informar troco nas obs.)
+                </option>
+              </select>
+            </div>
+
+            <div>
+              <label
+                for="cliente-obs"
+                class="block text-xs font-medium text-neutral-400"
+                >Observações (opcional)</label
+              >
+              <input
+                id="cliente-obs"
+                type="text"
+                placeholder="Ex: Sem cebola, carne ao ponto, troco para R$ 50"
+                class="mt-1 w-full rounded-xl border border-neutral-800 bg-black px-3.5 py-2.5 text-sm text-white placeholder-neutral-600 focus:border-white focus:outline-none"
+              />
+            </div>
           </div>
+
+          <!-- Resumo financeiro -->
+          <div
+            class="space-y-1.5 rounded-2xl border border-neutral-800 bg-black p-4 text-sm"
+          >
+            <div class="flex justify-between text-neutral-400">
+              <span>Subtotal</span>
+              <span id="resumo-subtotal">R$ 0,00</span>
+            </div>
+            <div class="flex justify-between text-neutral-400">
+              <span>Taxa de entrega</span>
+              <span id="resumo-taxa">R$ 6,00</span>
+            </div>
+            <div
+              class="flex justify-between border-t border-neutral-800 pt-2 text-base font-extrabold text-white"
+            >
+              <span>Total</span>
+              <span id="resumo-total">R$ 0,00</span>
+            </div>
+          </div>
+
+          <p
+            id="msg-erro"
+            class="hidden text-center text-xs font-semibold text-red-400"
+          ></p>
         </div>
 
-        <!-- Resumo financeiro -->
-        <div class="space-y-1.5 rounded-2xl border border-neutral-800 bg-black p-4 text-sm">
-          <div class="flex justify-between text-neutral-400">
-            <span>Subtotal</span>
-            <span id="resumo-subtotal">R$ 0,00</span>
-          </div>
-          <div class="flex justify-between text-neutral-400">
-            <span>Taxa de entrega</span>
-            <span id="resumo-taxa">R$ 6,00</span>
-          </div>
-          <div class="flex justify-between border-t border-neutral-800 pt-2 text-base font-extrabold text-white">
-            <span>Total</span>
-            <span id="resumo-total">R$ 0,00</span>
-          </div>
+        <!-- Botão Enviar WhatsApp -->
+        <div class="border-t border-neutral-800 p-4">
+          <button
+            type="button"
+            onclick="enviarPedidoWhatsApp()"
+            class="flex w-full items-center justify-center gap-2 rounded-xl bg-emerald-500 px-5 py-3.5 text-sm font-bold text-black transition hover:bg-emerald-400"
+          >
+            Enviar pedido no WhatsApp
+          </button>
         </div>
-
-        <p id="msg-erro" class="hidden text-center text-xs font-semibold text-red-400"></p>
-      </div>
-
-      <!-- Botão Enviar WhatsApp -->
-      <div class="border-t border-neutral-800 p-4">
-        <button
-          type="button"
-          onclick="enviarPedidoWhatsApp()"
-          class="flex w-full items-center justify-center gap-2 rounded-xl bg-emerald-500 px-5 py-3.5 text-sm font-bold text-black transition hover:bg-emerald-400"
-        >
-          Enviar pedido no WhatsApp
-        </button>
       </div>
     </div>
-  </div>
 
-  <script>
-    // TROQUE AQUI PELO SEU WHATSAPP (55 + DDD + número, só dígitos)
-    const WHATSAPP_NUMERO = "5521999999999";
-    const TAXA_ENTREGA = 6.00;
+    <script>
+      // TROQUE AQUI PELO SEU WHATSAPP (55 + DDD + número, só dígitos)
+      const WHATSAPP_NUMERO = "5521999999999";
+      const TAXA_ENTREGA = 6.0;
 
-    const PRODUTOS = [
-      {
-        id: 1,
-        categoria: "Hambúrgueres",
-        nome: "Smash Clássico",
-        descricao: "Pão brioche selado, 2 blends 90g na chapa, cheddar duplo e maionese da casa.",
-        preco: 26.90,
-        emoji: "🍔",
-        destaque: "Mais pedido"
-      },
-      {
-        id: 2,
-        categoria: "Hambúrgueres",
-        nome: "Brasa Bacon",
-        descricao: "Blend artesanal 160g, queijo prato derretido, bacon crocante e barbecue defumado.",
-        preco: 32.90,
-        emoji: "🥓",
-        destaque: ""
-      },
-      {
-        id: 3,
-        categoria: "Hambúrgueres",
-        nome: "Cheddar Melt",
-        descricao: "Blend 160g, creme de cheddar artesanal e cebola caramelizada no pão australiano.",
-        preco: 34.90,
-        emoji: "🧀",
-        destaque: ""
-      },
-      {
-        id: 4,
-        categoria: "Combos",
-        nome: "Combo Smash + Batata + Refri",
-        descricao: "1 Smash Clássico + batata frita individual crocante + refrigerante lata 350ml.",
-        preco: 39.90,
-        emoji: "🍟",
-        destaque: "Economize R$ 6"
-      },
-      {
-        id: 5,
-        categoria: "Combos",
-        nome: "Combo Casal Brasa",
-        descricao: "2 Brasa Bacon + 1 batata grande com cheddar e bacon + 2 refrigerantes lata.",
-        preco: 79.90,
-        emoji: "🔥",
-        destaque: "Ideal pra 2"
-      },
-      {
-        id: 6,
-        categoria: "Porções",
-        nome: "Batata Rústica c/ Cheddar e Bacon",
-        descricao: "Porção generosa (350g) temperada com páprica, creme de cheddar e bacon picado.",
-        preco: 24.90,
-        emoji: "🍟",
-        destaque: ""
-      },
-      {
-        id: 7,
-        categoria: "Porções",
-        nome: "Anéis de Cebola (10 un.)",
-        descricao: "Empanados e sequinhos, acompanha molho barbecue da casa.",
-        preco: 18.90,
-        emoji: "🧅",
-        destaque: ""
-      },
-      {
-        id: 8,
-        categoria: "Bebidas",
-        nome: "Coca-Cola Lata 350ml",
-        descricao: "Bem gelada (Original ou Sem Açúcar — informe nas observações).",
-        preco: 6.50,
-        emoji: "🥤",
-        destaque: ""
-      },
-      {
-        id: 9,
-        categoria: "Bebidas",
-        nome: "Guaraná Antarctica Lata 350ml",
-        descricao: "Lata 350ml trincando de gelada.",
-        preco: 6.00,
-        emoji: "🥫",
-        destaque: ""
-      },
-      {
-        id: 10,
-        categoria: "Bebidas",
-        nome: "Milkshake de Nutella 400ml",
-        descricao: "Sorvete cremoso de creme batido com Nutella de verdade.",
-        preco: 19.90,
-        emoji: "🍫",
-        destaque: ""
+      const PRODUTOS = [
+        {
+          id: 1,
+          categoria: "Hambúrgueres",
+          nome: "Smash Clássico",
+          descricao:
+            "Pão brioche selado, 2 blends 90g na chapa, cheddar duplo e maionese da casa.",
+          preco: 26.9,
+          emoji: "🍔",
+          destaque: "Mais pedido",
+        },
+        {
+          id: 2,
+          categoria: "Hambúrgueres",
+          nome: "Brasa Bacon",
+          descricao:
+            "Blend artesanal 160g, queijo prato derretido, bacon crocante e barbecue defumado.",
+          preco: 32.9,
+          emoji: "🥓",
+          destaque: "",
+        },
+        {
+          id: 3,
+          categoria: "Hambúrgueres",
+          nome: "Cheddar Melt",
+          descricao:
+            "Blend 160g, creme de cheddar artesanal e cebola caramelizada no pão australiano.",
+          preco: 34.9,
+          emoji: "🧀",
+          destaque: "",
+        },
+        {
+          id: 4,
+          categoria: "Combos",
+          nome: "Combo Smash + Batata + Refri",
+          descricao:
+            "1 Smash Clássico + batata frita individual crocante + refrigerante lata 350ml.",
+          preco: 39.9,
+          emoji: "🍟",
+          destaque: "Economize R$ 6",
+        },
+        {
+          id: 5,
+          categoria: "Combos",
+          nome: "Combo Casal Brasa",
+          descricao:
+            "2 Brasa Bacon + 1 batata grande com cheddar e bacon + 2 refrigerantes lata.",
+          preco: 79.9,
+          emoji: "🔥",
+          destaque: "Ideal pra 2",
+        },
+        {
+          id: 6,
+          categoria: "Porções",
+          nome: "Batata Rústica c/ Cheddar e Bacon",
+          descricao:
+            "Porção generosa (350g) temperada com páprica, creme de cheddar e bacon picado.",
+          preco: 24.9,
+          emoji: "🍟",
+          destaque: "",
+        },
+        {
+          id: 7,
+          categoria: "Porções",
+          nome: "Anéis de Cebola (10 un.)",
+          descricao: "Empanados e sequinhos, acompanha molho barbecue da casa.",
+          preco: 18.9,
+          emoji: "🧅",
+          destaque: "",
+        },
+        {
+          id: 8,
+          categoria: "Bebidas",
+          nome: "Coca-Cola Lata 350ml",
+          descricao:
+            "Bem gelada (Original ou Sem Açúcar — informe nas observações).",
+          preco: 6.5,
+          emoji: "🥤",
+          destaque: "",
+        },
+        {
+          id: 9,
+          categoria: "Bebidas",
+          nome: "Guaraná Antarctica Lata 350ml",
+          descricao: "Lata 350ml trincando de gelada.",
+          preco: 6.0,
+          emoji: "🥫",
+          destaque: "",
+        },
+        {
+          id: 10,
+          categoria: "Bebidas",
+          nome: "Milkshake de Nutella 400ml",
+          descricao: "Sorvete cremoso de creme batido com Nutella de verdade.",
+          preco: 19.9,
+          emoji: "🍫",
+          destaque: "",
+        },
+      ];
+
+      const CATEGORIAS = [
+        "Todos",
+        "Hambúrgueres",
+        "Combos",
+        "Porções",
+        "Bebidas",
+      ];
+      let categoriaAtiva = "Todos";
+      let modoEntrega = "entrega";
+      const carrinho = {};
+
+      function formatarMoeda(valor) {
+        return valor.toLocaleString("pt-BR", {
+          style: "currency",
+          currency: "BRL",
+        });
       }
-    ];
 
-    const CATEGORIAS = ["Todos", "Hambúrgueres", "Combos", "Porções", "Bebidas"];
-    let categoriaAtiva = "Todos";
-    let modoEntrega = "entrega";
-    const carrinho = {};
-
-    function formatarMoeda(valor) {
-      return valor.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
-    }
-
-    function renderCategorias() {
-      const container = document.getElementById("categorias");
-      container.innerHTML = CATEGORIAS.map((cat) => {
-        const ativo = cat === categoriaAtiva;
-        const classes = ativo
-          ? "bg-white text-black border-white"
-          : "bg-neutral-900 text-neutral-300 border-neutral-800 hover:border-neutral-600";
-        return `
+      function renderCategorias() {
+        const container = document.getElementById("categorias");
+        container.innerHTML = CATEGORIAS.map((cat) => {
+          const ativo = cat === categoriaAtiva;
+          const classes = ativo
+            ? "bg-white text-black border-white"
+            : "bg-neutral-900 text-neutral-300 border-neutral-800 hover:border-neutral-600";
+          return `
           <button
             type="button"
             onclick="selecionarCategoria('${cat}')"
@@ -315,26 +390,29 @@
             ${cat}
           </button>
         `;
-      }).join("");
-    }
+        }).join("");
+      }
 
-    function selecionarCategoria(cat) {
-      categoriaAtiva = cat;
-      renderCategorias();
-      renderProdutos();
-    }
+      function selecionarCategoria(cat) {
+        categoriaAtiva = cat;
+        renderCategorias();
+        renderProdutos();
+      }
 
-    function renderProdutos() {
-      const container = document.getElementById("lista-produtos");
-      const filtrados = categoriaAtiva === "Todos"
-        ? PRODUTOS
-        : PRODUTOS.filter((p) => p.categoria === categoriaAtiva);
+      function renderProdutos() {
+        const container = document.getElementById("lista-produtos");
+        const filtrados =
+          categoriaAtiva === "Todos"
+            ? PRODUTOS
+            : PRODUTOS.filter((p) => p.categoria === categoriaAtiva);
 
-      container.innerHTML = filtrados.map((item) => {
-        const qtd = carrinho[item.id] || 0;
-        const controle = qtd === 0
-          ? `<button type="button" onclick="alterarQtd(${item.id}, 1)" class="rounded-lg bg-white px-3.5 py-2 text-xs font-bold text-black transition hover:bg-neutral-200">+ Adicionar</button>`
-          : `
+        container.innerHTML = filtrados
+          .map((item) => {
+            const qtd = carrinho[item.id] || 0;
+            const controle =
+              qtd === 0
+                ? `<button type="button" onclick="alterarQtd(${item.id}, 1)" class="rounded-lg bg-white px-3.5 py-2 text-xs font-bold text-black transition hover:bg-neutral-200">+ Adicionar</button>`
+                : `
             <div class="inline-flex items-center gap-2 rounded-lg border border-neutral-700 bg-black px-2 py-1">
               <button type="button" onclick="alterarQtd(${item.id}, -1)" class="h-6 w-6 rounded text-sm font-bold text-neutral-300 hover:bg-neutral-800 hover:text-white">−</button>
               <span class="min-w-[18px] text-center text-sm font-bold text-white">${qtd}</span>
@@ -342,11 +420,11 @@
             </div>
           `;
 
-        const selo = item.destaque
-          ? `<span class="rounded bg-neutral-800 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-neutral-200">${item.destaque}</span>`
-          : "";
+            const selo = item.destaque
+              ? `<span class="rounded bg-neutral-800 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-neutral-200">${item.destaque}</span>`
+              : "";
 
-        return `
+            return `
           <article class="flex items-center justify-between gap-4 rounded-2xl border border-neutral-800 bg-neutral-900/50 p-4 transition hover:border-neutral-700">
             <div class="flex items-start gap-3.5">
               <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-neutral-800 bg-black text-2xl">
@@ -366,55 +444,59 @@
             </div>
           </article>
         `;
-      }).join("");
-    }
-
-    function alterarQtd(id, delta) {
-      const atual = carrinho[id] || 0;
-      const nova = atual + delta;
-      if (nova <= 0) {
-        delete carrinho[id];
-      } else {
-        carrinho[id] = nova;
+          })
+          .join("");
       }
-      renderProdutos();
-      atualizarResumo();
-    }
 
-    function calcularTotais() {
-      let totalItens = 0;
-      let subtotal = 0;
-      for (const [idStr, qtd] of Object.entries(carrinho)) {
-        const prod = PRODUTOS.find((p) => p.id === Number(idStr));
-        if (prod) {
-          totalItens += qtd;
-          subtotal += prod.preco * qtd;
+      function alterarQtd(id, delta) {
+        const atual = carrinho[id] || 0;
+        const nova = atual + delta;
+        if (nova <= 0) {
+          delete carrinho[id];
+        } else {
+          carrinho[id] = nova;
         }
-      }
-      const taxa = (modoEntrega === "entrega" && totalItens > 0) ? TAXA_ENTREGA : 0;
-      return { totalItens, subtotal, taxa, total: subtotal + taxa };
-    }
-
-    function atualizarResumo() {
-      const { totalItens, subtotal, taxa, total } = calcularTotais();
-      const barra = document.getElementById("barra-carrinho");
-
-      if (totalItens === 0) {
-        barra.classList.add("hidden");
-        fecharCarrinho();
-        return;
+        renderProdutos();
+        atualizarResumo();
       }
 
-      barra.classList.remove("hidden");
-      document.getElementById("barra-qtd").textContent =
-        totalItens === 1 ? "1 item" : `${totalItens} itens`;
-      document.getElementById("barra-total").textContent = formatarMoeda(subtotal);
+      function calcularTotais() {
+        let totalItens = 0;
+        let subtotal = 0;
+        for (const [idStr, qtd] of Object.entries(carrinho)) {
+          const prod = PRODUTOS.find((p) => p.id === Number(idStr));
+          if (prod) {
+            totalItens += qtd;
+            subtotal += prod.preco * qtd;
+          }
+        }
+        const taxa =
+          modoEntrega === "entrega" && totalItens > 0 ? TAXA_ENTREGA : 0;
+        return { totalItens, subtotal, taxa, total: subtotal + taxa };
+      }
 
-      // Atualiza itens dentro do modal
-      const modalItens = document.getElementById("modal-itens");
-      modalItens.innerHTML = Object.entries(carrinho).map(([idStr, qtd]) => {
-        const prod = PRODUTOS.find((p) => p.id === Number(idStr));
-        return `
+      function atualizarResumo() {
+        const { totalItens, subtotal, taxa, total } = calcularTotais();
+        const barra = document.getElementById("barra-carrinho");
+
+        if (totalItens === 0) {
+          barra.classList.add("hidden");
+          fecharCarrinho();
+          return;
+        }
+
+        barra.classList.remove("hidden");
+        document.getElementById("barra-qtd").textContent =
+          totalItens === 1 ? "1 item" : `${totalItens} itens`;
+        document.getElementById("barra-total").textContent =
+          formatarMoeda(subtotal);
+
+        // Atualiza itens dentro do modal
+        const modalItens = document.getElementById("modal-itens");
+        modalItens.innerHTML = Object.entries(carrinho)
+          .map(([idStr, qtd]) => {
+            const prod = PRODUTOS.find((p) => p.id === Number(idStr));
+            return `
           <div class="flex items-center justify-between gap-3 rounded-xl border border-neutral-800 bg-black p-3">
             <div>
               <p class="text-sm font-semibold text-white">${prod.nome}</p>
@@ -427,94 +509,106 @@
             </div>
           </div>
         `;
-      }).join("");
+          })
+          .join("");
 
-      document.getElementById("resumo-subtotal").textContent = formatarMoeda(subtotal);
-      document.getElementById("resumo-taxa").textContent = taxa === 0 ? "Grátis" : formatarMoeda(taxa);
-      document.getElementById("resumo-total").textContent = formatarMoeda(total);
-    }
-
-    function definirModoEntrega(modo) {
-      modoEntrega = modo;
-      const btnEntrega = document.getElementById("btn-entrega");
-      const btnRetirada = document.getElementById("btn-retirada");
-      const blocoEndereco = document.getElementById("bloco-endereco");
-
-      if (modo === "entrega") {
-        btnEntrega.className = "rounded-xl border border-white bg-white px-3 py-2.5 text-sm font-semibold text-black transition";
-        btnRetirada.className = "rounded-xl border border-neutral-800 bg-black px-3 py-2.5 text-sm font-semibold text-neutral-400 transition hover:border-neutral-600";
-        blocoEndereco.classList.remove("hidden");
-      } else {
-        btnRetirada.className = "rounded-xl border border-white bg-white px-3 py-2.5 text-sm font-semibold text-black transition";
-        btnEntrega.className = "rounded-xl border border-neutral-800 bg-black px-3 py-2.5 text-sm font-semibold text-neutral-400 transition hover:border-neutral-600";
-        blocoEndereco.classList.add("hidden");
-      }
-      atualizarResumo();
-    }
-
-    function abrirCarrinho() {
-      document.getElementById("msg-erro").classList.add("hidden");
-      atualizarResumo();
-      const modal = document.getElementById("modal-carrinho");
-      modal.classList.remove("hidden");
-      modal.classList.add("flex");
-    }
-
-    function fecharCarrinho() {
-      const modal = document.getElementById("modal-carrinho");
-      modal.classList.add("hidden");
-      modal.classList.remove("flex");
-    }
-
-    function enviarPedidoWhatsApp() {
-      const nome = document.getElementById("cliente-nome").value.trim();
-      const endereco = document.getElementById("cliente-endereco").value.trim();
-      const pagamento = document.getElementById("cliente-pagamento").value;
-      const obs = document.getElementById("cliente-obs").value.trim();
-      const erroEl = document.getElementById("msg-erro");
-
-      if (!nome) {
-        erroEl.textContent = "Informe seu nome para continuar.";
-        erroEl.classList.remove("hidden");
-        return;
-      }
-      if (modoEntrega === "entrega" && !endereco) {
-        erroEl.textContent = "Informe o endereço completo para entrega.";
-        erroEl.classList.remove("hidden");
-        return;
+        document.getElementById("resumo-subtotal").textContent =
+          formatarMoeda(subtotal);
+        document.getElementById("resumo-taxa").textContent =
+          taxa === 0 ? "Grátis" : formatarMoeda(taxa);
+        document.getElementById("resumo-total").textContent =
+          formatarMoeda(total);
       }
 
-      erroEl.classList.add("hidden");
-      const { subtotal, taxa, total } = calcularTotais();
+      function definirModoEntrega(modo) {
+        modoEntrega = modo;
+        const btnEntrega = document.getElementById("btn-entrega");
+        const btnRetirada = document.getElementById("btn-retirada");
+        const blocoEndereco = document.getElementById("bloco-endereco");
 
-      const linhasItens = Object.entries(carrinho).map(([idStr, qtd]) => {
-        const prod = PRODUTOS.find((p) => p.id === Number(idStr));
-        return `• ${qtd}x ${prod.nome} — ${formatarMoeda(prod.preco * qtd)}`;
-      });
+        if (modo === "entrega") {
+          btnEntrega.className =
+            "rounded-xl border border-white bg-white px-3 py-2.5 text-sm font-semibold text-black transition";
+          btnRetirada.className =
+            "rounded-xl border border-neutral-800 bg-black px-3 py-2.5 text-sm font-semibold text-neutral-400 transition hover:border-neutral-600";
+          blocoEndereco.classList.remove("hidden");
+        } else {
+          btnRetirada.className =
+            "rounded-xl border border-white bg-white px-3 py-2.5 text-sm font-semibold text-black transition";
+          btnEntrega.className =
+            "rounded-xl border border-neutral-800 bg-black px-3 py-2.5 text-sm font-semibold text-neutral-400 transition hover:border-neutral-600";
+          blocoEndereco.classList.add("hidden");
+        }
+        atualizarResumo();
+      }
 
-      const linhas = [
-        "*NOVO PEDIDO — BRASA BURGER (DEMO)*",
-        "",
-        ...linhasItens,
-        "",
-        `Subtotal: ${formatarMoeda(subtotal)}`,
-        `Entrega: ${taxa === 0 ? "Retirada no balcão (Grátis)" : formatarMoeda(taxa)}`,
-        `*Total: ${formatarMoeda(total)}*`,
-        "",
-        `*Cliente:* ${nome}`,
-        ...(modoEntrega === "entrega" ? [`*Endereço:* ${endereco}`] : ["*Modalidade:* Retirada no balcão"]),
-        `*Pagamento:* ${pagamento}`,
-        ...(obs ? [`*Observações:* ${obs}`] : [])
-      ];
+      function abrirCarrinho() {
+        document.getElementById("msg-erro").classList.add("hidden");
+        atualizarResumo();
+        const modal = document.getElementById("modal-carrinho");
+        modal.classList.remove("hidden");
+        modal.classList.add("flex");
+      }
 
-      const url = `https://wa.me/${21998542598}?text=${encodeURIComponent(linhas.join("\n"))}`;
-      window.open(url, "_blank", "noopener,noreferrer");
-    }
+      function fecharCarrinho() {
+        const modal = document.getElementById("modal-carrinho");
+        modal.classList.add("hidden");
+        modal.classList.remove("flex");
+      }
 
-    // Inicialização
-    renderCategorias();
-    renderProdutos();
-    definirModoEntrega("entrega");
-  </script>
-</body>
+      function enviarPedidoWhatsApp() {
+        const nome = document.getElementById("cliente-nome").value.trim();
+        const endereco = document
+          .getElementById("cliente-endereco")
+          .value.trim();
+        const pagamento = document.getElementById("cliente-pagamento").value;
+        const obs = document.getElementById("cliente-obs").value.trim();
+        const erroEl = document.getElementById("msg-erro");
+
+        if (!nome) {
+          erroEl.textContent = "Informe seu nome para continuar.";
+          erroEl.classList.remove("hidden");
+          return;
+        }
+        if (modoEntrega === "entrega" && !endereco) {
+          erroEl.textContent = "Informe o endereço completo para entrega.";
+          erroEl.classList.remove("hidden");
+          return;
+        }
+
+        erroEl.classList.add("hidden");
+        const { subtotal, taxa, total } = calcularTotais();
+
+        const linhasItens = Object.entries(carrinho).map(([idStr, qtd]) => {
+          const prod = PRODUTOS.find((p) => p.id === Number(idStr));
+          return `• ${qtd}x ${prod.nome} — ${formatarMoeda(prod.preco * qtd)}`;
+        });
+
+        const linhas = [
+          "*NOVO PEDIDO — BRASA BURGER (DEMO)*",
+          "",
+          ...linhasItens,
+          "",
+          `Subtotal: ${formatarMoeda(subtotal)}`,
+          `Entrega: ${taxa === 0 ? "Retirada no balcão (Grátis)" : formatarMoeda(taxa)}`,
+          `*Total: ${formatarMoeda(total)}*`,
+          "",
+          `*Cliente:* ${nome}`,
+          ...(modoEntrega === "entrega"
+            ? [`*Endereço:* ${endereco}`]
+            : ["*Modalidade:* Retirada no balcão"]),
+          `*Pagamento:* ${pagamento}`,
+          ...(obs ? [`*Observações:* ${obs}`] : []),
+        ];
+
+        const url = `https://wa.me/${5521998542598}?text=${encodeURIComponent(linhas.join("\n"))}`;
+        window.open(url, "_blank", "noopener,noreferrer");
+      }
+
+      // Inicialização
+      renderCategorias();
+      renderProdutos();
+      definirModoEntrega("entrega");
+    </script>
+  </body>
 </html>
